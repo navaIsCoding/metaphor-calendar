@@ -1,0 +1,13 @@
+{
+  "name": "my-electron-app",
+  "productName": "Metaphor Inspired Calendar",
+  "version": "1.0.0",
+  "description": "A minimal Electron calendar app inspired by Metaphor",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^latest"
+  }
+}

@@ -1,0 +1,73 @@
+@font-face {
+    font-family: 'Juana';
+    src: url(fonts/Juana\ Black.ttf);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+
+  user-select: none;
+  -webkit-app-region: drag;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    width: 13.375rem;
+    padding: 1rem 1.0625rem;
+    width: 100vh;
+    height: 100vh;
+
+    background-image: url("assets/metaphor\ bg\ final.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+button,
+input,
+textarea,
+select {
+  -webkit-app-region: no-drag;
+  cursor: pointer;
+}
+
+#month {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #d40549;
+    font-family: 'Juana', sans-serif;
+    font-size: 2rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.2rem;
+
+    margin-top: 3rem;
+}
+
+#day {
+    color: #ffeeee;
+    text-align: center;
+    font-family: 'Juana', sans-serif;
+    font-size: 8.5rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal; 
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
